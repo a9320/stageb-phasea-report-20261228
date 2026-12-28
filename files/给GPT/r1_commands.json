@@ -1,0 +1,132 @@
+{
+ "persistent_commands": [
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetApplicationFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetApplicationFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetAddressFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetAddressFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetProtocolPortFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetProtocolPortFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetServiceFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetServiceFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetInterfaceFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetInterfaceFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetInterfaceTypeFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetInterfaceTypeFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-CimInstance -Namespace root/StandardCimv2 -ClassName MSFT_NetNetworkLayerSecurityFilter",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetNetworkLayerSecurityFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  }
+ ],
+ "active_commands": [
+  {
+   "command": "Get-NetFirewallApplicationFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetApplicationFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallAddressFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetAddressFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallPortFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetProtocolPortFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallServiceFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetServiceFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallInterfaceFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetInterfaceFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallInterfaceTypeFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetInterfaceTypeFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  },
+  {
+   "command": "Get-NetFirewallSecurityFilter -PolicyStore ActiveStore",
+   "count": 677,
+   "errors": 0
+  },
+  {
+   "command": "MSFT_NetNetworkLayerSecurityFilter bulk sufficient (no per-rule needed)",
+   "count": 677
+  }
+ ]
+}
