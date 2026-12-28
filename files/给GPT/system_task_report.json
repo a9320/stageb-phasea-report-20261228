@@ -1,0 +1,87 @@
+﻿{
+    "run_id":  "stageb-phasea-20261228-2135",
+    "task_name":  "BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+    "protected_dir":  "C:/ProgramData/BenchPilot-PhaseA/stageb-phasea-20261228-2135",
+    "out_dir":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\evidence-stageb\\r1r4\\stageb-phasea-20261228-2135\\R2\\raw_system",
+    "steps":  [
+                  {
+                      "ok":  true,
+                      "step":  "create_protected_dir",
+                      "detail":  {
+                                     "access":  [
+                                                    "NT AUTHORITY\\SYSTEM:FullControl",
+                                                    "BUILTIN\\Administrators:FullControl"
+                                                ],
+                                     "owner":  "LAPTOP-7UVF08QB\\Lenovo"
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "copy_script",
+                      "detail":  {
+                                     "path":  "C:\\ProgramData\\BenchPilot-PhaseA\\stageb-phasea-20261228-2135\\phasea_system_probe.ps1",
+                                     "sha256":  "ba1cf17be41f5c6649ba10044e42dfb5e1d7042758266b6d4c1bb5fd95e3723f",
+                                     "bytes":  7804
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "register_task_inert",
+                      "detail":  {
+                                     "runlevel":  "Highest",
+                                     "principal":  "SYSTEM",
+                                     "action_execute":  "powershell.exe",
+                                     "exec_limit":  "PT10M",
+                                     "state":  "Ready",
+                                     "action_args":  "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"C:\\ProgramData\\BenchPilot-PhaseA\\stageb-phasea-20261228-2135\\phasea_system_probe.ps1\" -RunId stageb-phasea-20261228-2135 -OutDir \"D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\evidence-stageb\\r1r4\\stageb-phasea-20261228-2135\\R2\\raw_system\" -TaskName BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+                                     "triggers":  1
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "verify_task_stage2",
+                      "detail":  {
+                                     "script_sha256":  "ba1cf17be41f5c6649ba10044e42dfb5e1d7042758266b6d4c1bb5fd95e3723f",
+                                     "principal":  "SYSTEM",
+                                     "task_sddl":  "O:S-1-5-21-1412413870-2326339522-2936311791-1001G:S-1-5-21-1412413870-2326339522-2936311791-513D:(A;ID;0x1f019f;;;BA)(A;ID;0x1f019f;;;SY)(A;ID;FA;;;S-1-5-21-1412413870-2326339522-2936311791-1001)(A;;FR;;;SY)",
+                                     "state":  "Ready"
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "start_task_explicit",
+                      "detail":  {
+                                     "state_before":  "Ready",
+                                     "started_at":  "2026-12-28T22:44:48.123+08:00"
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "wait_task",
+                      "detail":  {
+                                     "self_unregister":  "SUCCESS",
+                                     "status":  "COMPLETED",
+                                     "finished_at":  "2026-12-28T22:45:19.057+08:00",
+                                     "last_state":  "Running"
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "verify_no_task_residue",
+                      "detail":  {
+                                     "task_exists":  false
+                                 }
+                  },
+                  {
+                      "ok":  true,
+                      "step":  "cleanup_protected_dir",
+                      "detail":  {
+                                     "dir_exists":  false
+                                 }
+                  }
+              ],
+    "errors":  [
+
+               ],
+    "finished_at":  "2026-12-28T22:45:24.307+08:00"
+}
