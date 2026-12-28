@@ -1,0 +1,266 @@
+{
+ "run_id": "stageb-phasea-20261228-2135",
+ "generated_at": "2026-12-28T22:46:17+08:00",
+ "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+ "persistent": {
+  "count": 677,
+  "canonical_status": "OK",
+  "baseline_eligible": true,
+  "hash_status": {
+   "base": "VALID",
+   "filter": "VALID",
+   "full": "VALID"
+  },
+  "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+  "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+  "diagnostic_digest": null,
+  "baseline_block_reasons": []
+ },
+ "active": {
+  "count": 677,
+  "canonical_status": "OK",
+  "baseline_eligible": true,
+  "hash_status": {
+   "base": "VALID",
+   "filter": "VALID",
+   "full": "VALID"
+  },
+  "base_hash": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+  "filter_hash": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+  "full_hash": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d",
+  "diagnostic_digest": null,
+  "baseline_block_reasons": []
+ },
+ "user_1": {
+  "count": 677,
+  "canonical_status": "OK",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+ },
+ "user_2": {
+  "count": 677,
+  "canonical_status": "OK",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+ },
+ "system_1": {
+  "count": 677,
+  "canonical_status": "OK",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+ },
+ "system_2": {
+  "count": 677,
+  "canonical_status": "OK",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+ },
+ "r2_summary": {
+  "run_id": "stageb-phasea-20261228-2135",
+  "collections": {
+   "user_1": {
+    "stable": {
+     "stable": true,
+     "full_hashes": [
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+     ]
+    },
+    "snapshot_ids": [
+     "user_1-pre",
+     "user_1",
+     "user_1-post"
+    ],
+    "meta": {
+     "context_label": "user_1",
+     "identity": "LAPTOP-7UVF08QB\\Lenovo",
+     "is_admin": true,
+     "ps_version": "5.1.26100.10248",
+     "os": "Microsoft Windows NT 10.0.26300.0",
+     "netsecurity_version": "2.0.0.0",
+     "culture": "zh-CN",
+     "ui_culture": "zh-CN",
+     "store": "PersistentStore",
+     "schema_version": "firewall-canonical-v2.1",
+     "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+     "collector_version": "phasea-collector-v1",
+     "meta_timestamp": "2026-12-28T22:42:53.762+08:00"
+    },
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "user_2": {
+    "stable": {
+     "stable": true,
+     "full_hashes": [
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+     ]
+    },
+    "snapshot_ids": [
+     "user_2-pre",
+     "user_2",
+     "user_2-post"
+    ],
+    "meta": {
+     "context_label": "user_2",
+     "identity": "LAPTOP-7UVF08QB\\Lenovo",
+     "is_admin": true,
+     "ps_version": "5.1.26100.10248",
+     "os": "Microsoft Windows NT 10.0.26300.0",
+     "netsecurity_version": "2.0.0.0",
+     "culture": "zh-CN",
+     "ui_culture": "zh-CN",
+     "store": "PersistentStore",
+     "schema_version": "firewall-canonical-v2.1",
+     "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+     "collector_version": "phasea-collector-v1",
+     "meta_timestamp": "2026-12-28T22:43:20.455+08:00"
+    },
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "system_1": {
+    "stable": {
+     "stable": true,
+     "full_hashes": [
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+     ]
+    },
+    "snapshot_ids": [
+     "system_1-pre",
+     "system_1",
+     "system_1-post"
+    ],
+    "meta": {
+     "identity": "NT AUTHORITY\\SYSTEM",
+     "context_label": "system_1",
+     "timestamp": "2026-12-28T22:45:00.443+08:00",
+     "culture": "zh-CN",
+     "is_admin": true,
+     "collector_version": "phasea-system-probe-v1",
+     "netsecurity_version": "2.0.0.0",
+     "schema_version": "firewall-canonical-v2.1",
+     "ui_culture": "zh-CN",
+     "os": "Microsoft Windows NT 10.0.26300.0",
+     "ps_version": "5.1.26100.10248",
+     "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+     "store": "PersistentStore"
+    },
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "system_2": {
+    "stable": {
+     "stable": true,
+     "full_hashes": [
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+      "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+     ]
+    },
+    "snapshot_ids": [
+     "system_2-pre",
+     "system_2",
+     "system_2-post"
+    ],
+    "meta": {
+     "identity": "NT AUTHORITY\\SYSTEM",
+     "context_label": "system_2",
+     "timestamp": "2026-12-28T22:45:14.390+08:00",
+     "culture": "zh-CN",
+     "is_admin": true,
+     "collector_version": "phasea-system-probe-v1",
+     "netsecurity_version": "2.0.0.0",
+     "schema_version": "firewall-canonical-v2.1",
+     "ui_culture": "zh-CN",
+     "os": "Microsoft Windows NT 10.0.26300.0",
+     "ps_version": "5.1.26100.10248",
+     "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+     "store": "PersistentStore"
+    },
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   }
+  },
+  "diff_user": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0
+  },
+  "diff_system": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0
+  },
+  "diff_cross": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0
+  },
+  "same_identity_stable": true,
+  "cross_identity_equal": true,
+  "boundary_note": "前后两次完整快照无法绝对排除期间瞬时变化又恢复；本结果仅证明采集前后快照一致。",
+  "canonical_status_rule": "canonical_status 只表示 canonical 数据完整性状态，不代替阶段 A 任务验收状态；R-3 查询失败不得计为 P0 PASS。"
+ },
+ "r1_summary": {
+  "run_id": "stageb-phasea-20261228-2135",
+  "persistent_count": 677,
+  "active_count": 677,
+  "persistent_hashes": {
+   "base": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+   "filter": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+   "full": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "active_hashes": {
+   "base": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+   "filter": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+   "full": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d"
+  },
+  "only_persistent": 0,
+  "only_active": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0,
+  "pre_post_stable": {
+   "persistent": true,
+   "active": true
+  },
+  "note": "ActiveStore 仅只读对照，不修改/同步/合并；两 Store 结果不得直接混为一个 hash。"
+ },
+ "r3_summary": {
+  "run_id": "stageb-phasea-20261228-2135",
+  "schema_id": "firewall-filter-projection-v1",
+  "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+  "formal_collection_snapshot_id": "r1r3-persistent",
+  "rules": 677,
+  "canonical_status": "OK",
+  "baseline_eligible": true,
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+  "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+  "diagnostic_digest": null,
+  "query_status_counts": {
+   "SUCCESS_PRESENT": 4739
+  },
+  "associations": 4739,
+  "raw_value_objects": 4739,
+  "projection_objects": 4739
+ },
+ "phasea_status": "R1 PASS / R2 PASS / R3 PASS / R4 PASS (with NOT VERIFIED sub-item: TaskScheduler event log disabled; findings: task SD user FullControl, parent ACL default, user context elevated)",
+ "archive": {
+  "file": "phasea-evidence-stageb-phasea-20261228-2135.zip",
+  "bytes": 6937543,
+  "sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c"
+ },
+ "delivery_record": {
+  "run_id": "stageb-phasea-20261228-2135",
+  "archive_file": "phasea-evidence-stageb-phasea-20261228-2135.zip",
+  "archive_bytes": 6937543,
+  "archive_sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c",
+  "created_at": "2026-12-28T22:51:00+08:00",
+  "creator": "LAPTOP-7UVF08QB\\Lenovo",
+  "manifest_sha256": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd",
+  "manifest_companion_sha256": "25b0d623020887d06e11907a4ff540e5498cb072a85555c526b42f478e2484a3",
+  "readback_verified": true,
+  "note": "delivery_record 位于归档外部（sibling），不进入归档；归档内包含 MANIFEST.sha256 与 MANIFEST.sha256.sha256。"
+ }
+}
