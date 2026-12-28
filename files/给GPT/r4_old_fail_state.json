@@ -1,0 +1,8 @@
+﻿{
+    "sha256":  "da1e33a752c1234598f907c215499e7ae369acb22a996c09e45de46ff5293066",
+    "bytes":  922,
+    "mtime":  "2026-12-27T21:50:52.887+08:00",
+    "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\evidence-stageb\\1a\\restore_guard_result.json",
+    "exists":  true,
+    "content":  "{\r\n    \"task\":  \"BenchPilot-1a-Guard-FaultTest-20261227\",\r\n    \"started\":  \"2026-12-27T21:50:43.7610483+08:00\",\r\n    \"ended\":  \"2026-12-27T21:50:52.8205053+08:00\",\r\n    \"run_as\":  \"NT AUTHORITY\\\\SYSTEM\",\r\n    \"pid\":  30560,\r\n    \"before_group_count\":  1,\r\n    \"before_group_names\":  [\r\n                               \"bench-pilot-1a-dummy-block\"\r\n                           ],\r\n    \"removed_names\":  [\r\n                          \"bench-pilot-1a-dummy-block\"\r\n                      ],\r\n    \"after_group_count\":  0,\r\n    \"before_total\":  662,\r\n    \"before_hash\":  \"1efc12af698500ed75feaefc163463616da1dfc51e49bd7dc23cb60268107e3f\",\r\n    \"after_total\":  661,\r\n    \"after_hash\":  \"327215a1b798a459f471cbcb2817404e6aaf5e86a46757ea96fbfb300c773778\",\r\n    \"baseline_hash\":  \"6c7568966b044c752f5bf031e2679eaa09417602b2afee9f8a6343a743f0556e\",\r\n    \"hash_match\":  false,\r\n    \"profiles_equal\":  true,\r\n    \"result\":  \"FAIL\"\r\n}\r\n"
+}
