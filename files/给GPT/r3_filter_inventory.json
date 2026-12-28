@@ -1,0 +1,934 @@
+{
+  "schema_version": "firewall-canonical-v2.1",
+  "created_at": "2026-12-28T21:53:12",
+  "source": "r3_discovery.json + r3_discovery_objects.json",
+  "classes": [
+    {
+      "class": "Application",
+      "cmdlet": "Get-NetFirewallApplicationFilter",
+      "actual_type": "MSFT_NetApplicationFilter",
+      "property_count": 20,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "AppPath",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "%SystemRoot%\\system32\\svchost.exe"
+        },
+        {
+          "name": "Package",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "Address",
+      "cmdlet": "Get-NetFirewallAddressFilter",
+      "actual_type": "MSFT_NetAddressFilter",
+      "property_count": 20,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "LocalAddress",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "RemoteAddress",
+          "cim_type": "StringArray",
+          "value_type": "System.String[]",
+          "sample": "LocalSubnet"
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "Port",
+      "cmdlet": "Get-NetFirewallPortFilter",
+      "actual_type": "MSFT_NetProtocolPortFilter",
+      "property_count": 23,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "DynamicTransport",
+          "cim_type": "UInt32",
+          "value_type": "System.UInt32",
+          "sample": "0"
+        },
+        {
+          "name": "IcmpType",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "LocalPort",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Protocol",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "TCP"
+        },
+        {
+          "name": "RemotePort",
+          "cim_type": "StringArray",
+          "value_type": "System.String[]",
+          "sample": "2869"
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "Service",
+      "cmdlet": "Get-NetFirewallServiceFilter",
+      "actual_type": "MSFT_NetServiceFilter",
+      "property_count": 19,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "ServiceName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "fdphost"
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "Interface",
+      "cmdlet": "Get-NetFirewallInterfaceFilter",
+      "actual_type": "MSFT_NetInterfaceFilter",
+      "property_count": 19,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InterfaceAlias",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "InterfaceType",
+      "cmdlet": "Get-NetFirewallInterfaceTypeFilter",
+      "actual_type": "MSFT_NetInterfaceTypeFilter",
+      "property_count": 19,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InterfaceType",
+          "cim_type": "UInt32",
+          "value_type": "System.UInt32",
+          "sample": "0"
+        }
+      ],
+      "method_members": []
+    },
+    {
+      "class": "Security",
+      "cmdlet": "Get-NetFirewallSecurityFilter",
+      "actual_type": "MSFT_NetNetworkLayerSecurityFilter",
+      "property_count": 24,
+      "properties": [
+        {
+          "name": "Caption",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Description",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "ElementName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "InstanceID",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "CommunicationStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "DetailedStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "HealthState",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "InstallDate",
+          "cim_type": "DateTime",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Name",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "OperatingStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OperationalStatus",
+          "cim_type": "UInt16Array",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "PrimaryStatus",
+          "cim_type": "UInt16",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "Status",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "StatusDescriptions",
+          "cim_type": "StringArray",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "CreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": "MSFT|FW|FirewallRule|NETDIS-UPnPHost-Out-TCP"
+        },
+        {
+          "name": "IsNegated",
+          "cim_type": "Boolean",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "SystemCreationClassName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "SystemName",
+          "cim_type": "String",
+          "value_type": "System.String",
+          "sample": ""
+        },
+        {
+          "name": "Authentication",
+          "cim_type": "UInt16",
+          "value_type": "System.UInt16",
+          "sample": "0"
+        },
+        {
+          "name": "Encryption",
+          "cim_type": "UInt16",
+          "value_type": "System.UInt16",
+          "sample": "0"
+        },
+        {
+          "name": "LocalUsers",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "OverrideBlockRules",
+          "cim_type": "Boolean",
+          "value_type": "System.Boolean",
+          "sample": "False"
+        },
+        {
+          "name": "RemoteMachines",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        },
+        {
+          "name": "RemoteUsers",
+          "cim_type": "String",
+          "value_type": null,
+          "sample": null
+        }
+      ],
+      "method_members": []
+    }
+  ]
+}
