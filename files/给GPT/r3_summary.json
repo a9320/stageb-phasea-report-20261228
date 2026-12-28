@@ -1,0 +1,18 @@
+{
+ "run_id": "stageb-phasea-20261228-2135",
+ "schema_id": "firewall-filter-projection-v1",
+ "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+ "formal_collection_snapshot_id": "r1r3-persistent",
+ "rules": 677,
+ "canonical_status": "OK",
+ "baseline_eligible": true,
+ "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+ "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+ "diagnostic_digest": null,
+ "query_status_counts": {
+  "SUCCESS_PRESENT": 4739
+ },
+ "associations": 4739,
+ "raw_value_objects": 4739,
+ "projection_objects": 4739
+}
