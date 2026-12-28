@@ -1,0 +1,12 @@
+﻿{
+    "timestamp":  "2026-12-28T22:50:58.436+08:00",
+    "log_enabled":  false,
+    "log_name":  "Microsoft-Windows-TaskScheduler/Operational",
+    "log_oldest":  null,
+    "log_max_size":  10485760,
+    "events":  [
+
+               ],
+    "log_retention":  false,
+    "query_error":  null
+}
