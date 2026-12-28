@@ -1,0 +1,1358 @@
+[
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallAddressFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "AssociatedNetIPsecRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "AssociatedNetIPsecMainModeRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallApplicationFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "Program",
+        "type": "System.String[]"
+      },
+      {
+        "name": "Package",
+        "type": "System.String[]"
+      },
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallInterfaceFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "AssociatedNetIPsecRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallInterfaceTypeFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "InterfaceType",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.InterfaceType[]"
+      },
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "AssociatedNetIPsecRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallPortFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "Protocol",
+        "type": "System.String[]"
+      },
+      {
+        "name": "DynamicTarget",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.DynamicTransport[]"
+      },
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "AssociatedNetIPsecRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallSecurityFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "Authentication",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.Authentication[]"
+      },
+      {
+        "name": "Encryption",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.Encryption[]"
+      },
+      {
+        "name": "OverrideBlockRules",
+        "type": "System.Boolean[]"
+      },
+      {
+        "name": "LocalUser",
+        "type": "System.String[]"
+      },
+      {
+        "name": "RemoteUser",
+        "type": "System.String[]"
+      },
+      {
+        "name": "RemoteMachine",
+        "type": "System.String[]"
+      },
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Get-NetFirewallServiceFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "Service",
+        "type": "System.String[]"
+      },
+      {
+        "name": "AssociatedNetFirewallRule",
+        "type": "Microsoft.Management.Infrastructure.CimInstance"
+      },
+      {
+        "name": "All",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallAddressFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "LocalAddress",
+        "type": "System.String[]"
+      },
+      {
+        "name": "RemoteAddress",
+        "type": "System.String[]"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallApplicationFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "Program",
+        "type": "System.String"
+      },
+      {
+        "name": "Package",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallInterfaceFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "InterfaceAlias",
+        "type": "System.String[]"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallInterfaceTypeFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "InterfaceType",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.InterfaceType"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallPortFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "Protocol",
+        "type": "System.String"
+      },
+      {
+        "name": "LocalPort",
+        "type": "System.String[]"
+      },
+      {
+        "name": "RemotePort",
+        "type": "System.String[]"
+      },
+      {
+        "name": "IcmpType",
+        "type": "System.String[]"
+      },
+      {
+        "name": "DynamicTarget",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.DynamicTransport"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallSecurityFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "Authentication",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.Authentication"
+      },
+      {
+        "name": "Encryption",
+        "type": "Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.Encryption"
+      },
+      {
+        "name": "OverrideBlockRules",
+        "type": "System.Boolean"
+      },
+      {
+        "name": "LocalUser",
+        "type": "System.String"
+      },
+      {
+        "name": "RemoteUser",
+        "type": "System.String"
+      },
+      {
+        "name": "RemoteMachine",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity | Where-Object Name -like *Firewall*Filter*",
+    "name": "Set-NetFirewallServiceFilter",
+    "command_type": "Function",
+    "parameters": [
+      {
+        "name": "PolicyStore",
+        "type": "System.String"
+      },
+      {
+        "name": "GPOSession",
+        "type": "System.String"
+      },
+      {
+        "name": "InputObject",
+        "type": "Microsoft.Management.Infrastructure.CimInstance[]"
+      },
+      {
+        "name": "Service",
+        "type": "System.String"
+      },
+      {
+        "name": "CimSession",
+        "type": "Microsoft.Management.Infrastructure.CimSession[]"
+      },
+      {
+        "name": "ThrottleLimit",
+        "type": "System.Int32"
+      },
+      {
+        "name": "AsJob",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "PassThru",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Verbose",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Debug",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "ErrorAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "WarningAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "InformationAction",
+        "type": "System.Management.Automation.ActionPreference"
+      },
+      {
+        "name": "ErrorVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WarningVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "InformationVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "OutBuffer",
+        "type": "System.Int32"
+      },
+      {
+        "name": "PipelineVariable",
+        "type": "System.String"
+      },
+      {
+        "name": "WhatIf",
+        "type": "System.Management.Automation.SwitchParameter"
+      },
+      {
+        "name": "Confirm",
+        "type": "System.Management.Automation.SwitchParameter"
+      }
+    ]
+  },
+  {
+    "command": "Get-Command -Module NetSecurity (filter *Firewall*Filter*)",
+    "params": "",
+    "count": 14,
+    "error": null
+  },
+  {
+    "command": "Get-NetFirewallApplicationFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 677,
+    "error": null
+  },
+  {
+    "command": "Get-NetFirewallAddressFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 0,
+    "error": "拒绝访问。 "
+  },
+  {
+    "command": "Get-NetFirewallPortFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 0,
+    "error": "拒绝访问。 "
+  },
+  {
+    "command": "Get-NetFirewallServiceFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 677,
+    "error": null
+  },
+  {
+    "command": "Get-NetFirewallInterfaceFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 0,
+    "error": "拒绝访问。 "
+  },
+  {
+    "command": "Get-NetFirewallInterfaceTypeFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 0,
+    "error": "拒绝访问。 "
+  },
+  {
+    "command": "Get-NetFirewallSecurityFilter",
+    "params": "-PolicyStore PersistentStore",
+    "count": 677,
+    "error": null
+  },
+  {
+    "command": "Get-NetFirewallRule -PolicyStore PersistentStore | Select -First 5",
+    "params": "",
+    "count": 5,
+    "error": null
+  }
+]
