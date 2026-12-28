@@ -1,0 +1,33 @@
+{
+ "discovery": [
+  {
+   "class": "Address",
+   "type": "class_level_enumeration_query_failed",
+   "error": "拒绝访问。 ",
+   "cmdlet": "Get-NetFirewallAddressFilter",
+   "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+  },
+  {
+   "class": "Port",
+   "type": "class_level_enumeration_query_failed",
+   "error": "拒绝访问。 ",
+   "cmdlet": "Get-NetFirewallPortFilter",
+   "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+  },
+  {
+   "class": "Interface",
+   "type": "class_level_enumeration_query_failed",
+   "error": "拒绝访问。 ",
+   "cmdlet": "Get-NetFirewallInterfaceFilter",
+   "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+  },
+  {
+   "class": "InterfaceType",
+   "type": "class_level_enumeration_query_failed",
+   "error": "拒绝访问。 ",
+   "cmdlet": "Get-NetFirewallInterfaceTypeFilter",
+   "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+  }
+ ],
+ "collection_query_failures": []
+}
