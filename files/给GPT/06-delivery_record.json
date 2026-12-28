@@ -1,0 +1,12 @@
+{
+  "run_id": "stageb-phasea-20261228-2135",
+  "archive_file": "phasea-evidence-stageb-phasea-20261228-2135.zip",
+  "archive_bytes": 6937543,
+  "archive_sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c",
+  "created_at": "2026-12-28T22:51:00+08:00",
+  "creator": "LAPTOP-7UVF08QB\\Lenovo",
+  "manifest_sha256": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd",
+  "manifest_companion_sha256": "25b0d623020887d06e11907a4ff540e5498cb072a85555c526b42f478e2484a3",
+  "readback_verified": true,
+  "note": "delivery_record 位于归档外部（sibling），不进入归档；归档内包含 MANIFEST.sha256 与 MANIFEST.sha256.sha256。"
+}
