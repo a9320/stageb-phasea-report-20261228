@@ -1,0 +1,151 @@
+{
+ "run_id": "stageb-phasea-20261228-2135",
+ "collections": {
+  "user_1": {
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "snapshot_ids": [
+    "user_1-pre",
+    "user_1",
+    "user_1-post"
+   ],
+   "meta": {
+    "context_label": "user_1",
+    "identity": "LAPTOP-7UVF08QB\\Lenovo",
+    "is_admin": true,
+    "ps_version": "5.1.26100.10248",
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "netsecurity_version": "2.0.0.0",
+    "culture": "zh-CN",
+    "ui_culture": "zh-CN",
+    "store": "PersistentStore",
+    "schema_version": "firewall-canonical-v2.1",
+    "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+    "collector_version": "phasea-collector-v1",
+    "meta_timestamp": "2026-12-28T22:42:53.762+08:00"
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "user_2": {
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "snapshot_ids": [
+    "user_2-pre",
+    "user_2",
+    "user_2-post"
+   ],
+   "meta": {
+    "context_label": "user_2",
+    "identity": "LAPTOP-7UVF08QB\\Lenovo",
+    "is_admin": true,
+    "ps_version": "5.1.26100.10248",
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "netsecurity_version": "2.0.0.0",
+    "culture": "zh-CN",
+    "ui_culture": "zh-CN",
+    "store": "PersistentStore",
+    "schema_version": "firewall-canonical-v2.1",
+    "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+    "collector_version": "phasea-collector-v1",
+    "meta_timestamp": "2026-12-28T22:43:20.455+08:00"
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "system_1": {
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "snapshot_ids": [
+    "system_1-pre",
+    "system_1",
+    "system_1-post"
+   ],
+   "meta": {
+    "identity": "NT AUTHORITY\\SYSTEM",
+    "context_label": "system_1",
+    "timestamp": "2026-12-28T22:45:00.443+08:00",
+    "culture": "zh-CN",
+    "is_admin": true,
+    "collector_version": "phasea-system-probe-v1",
+    "netsecurity_version": "2.0.0.0",
+    "schema_version": "firewall-canonical-v2.1",
+    "ui_culture": "zh-CN",
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "ps_version": "5.1.26100.10248",
+    "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+    "store": "PersistentStore"
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "system_2": {
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "snapshot_ids": [
+    "system_2-pre",
+    "system_2",
+    "system_2-post"
+   ],
+   "meta": {
+    "identity": "NT AUTHORITY\\SYSTEM",
+    "context_label": "system_2",
+    "timestamp": "2026-12-28T22:45:14.390+08:00",
+    "culture": "zh-CN",
+    "is_admin": true,
+    "collector_version": "phasea-system-probe-v1",
+    "netsecurity_version": "2.0.0.0",
+    "schema_version": "firewall-canonical-v2.1",
+    "ui_culture": "zh-CN",
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "ps_version": "5.1.26100.10248",
+    "schema_manifest_sha256": "2f1e061417ba03c6aa34d085b46980dc5b43685ac0a8a3b2bd6b8b6b10f6a64a",
+    "store": "PersistentStore"
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  }
+ },
+ "diff_user": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "diff_system": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "diff_cross": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "same_identity_stable": true,
+ "cross_identity_equal": true,
+ "boundary_note": "前后两次完整快照无法绝对排除期间瞬时变化又恢复；本结果仅证明采集前后快照一致。",
+ "canonical_status_rule": "canonical_status 只表示 canonical 数据完整性状态，不代替阶段 A 任务验收状态；R-3 查询失败不得计为 P0 PASS。"
+}
